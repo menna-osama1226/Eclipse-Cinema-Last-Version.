@@ -1,0 +1,87 @@
+body {
+    background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20230613/pngtree-fantasy-castle-hd-wallpaper-image_2951878.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;        
+    background-position: center;   
+    background-attachment: fixed;  
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #00441B;
+}
+.fantasy-Movies{
+    width: 85%;
+    padding: 25px;
+    text-align: center; 
+}
+.fantasy-Movies h2{
+    font-size: 60px;
+    color: azure;
+    margin-bottom:30px ;
+}
+.fmovies{
+    display: flex;
+    justify-content:space-around ;
+    flex-wrap: wrap;
+}
+.fmovie{
+    width: 300px;
+    background-color: #00441B;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.fmovie img {
+    display: block;         
+    width: 260px;           
+    height: 350px;          
+    object-fit: cover;      
+    margin: 0 auto 15px;    
+    border-radius: 8px;     
+}
+.fmovie{
+    color: azure;
+    padding: 10px;
+
+}
+.fmovie p{
+    font-size: 20px;
+    justify-content: space-between;
+}
+.fmovie h3{
+    font-size: 25px;
+}
+.fmovie:hover{
+    width: 300px;
+    background-color: azure;
+    color: #00441B;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 10px;
+    box-shadow: 5px 5px 5px#00441B ;
+    text-align: center;
+    cursor: pointer;
+}
+button{
+    font-size: 25px;
+    color: #00441B;
+    background-color: azure;
+    border: 5px #00441B solid;
+    border-radius: 10px;
+
+}
+button:hover{
+    font-size: 25px;
+    color: azure;
+    background-color: #00441B;
+    border:  5px #00441B solid;
+    border-radius: 10px;
+}

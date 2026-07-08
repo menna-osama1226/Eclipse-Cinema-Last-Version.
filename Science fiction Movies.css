@@ -1,0 +1,87 @@
+body {
+    background-image: url('https://w0.peakpx.com/wallpaper/912/721/HD-wallpaper-space-starry-sky-trees-stars.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;       
+    background-position: center;  
+    background-attachment: fixed; 
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1A1B2E;
+}
+.Science-fiction-Movies{
+    width: 85%;
+    padding: 25px;
+    text-align: center; 
+}
+.Science-fiction-Movies h2{
+    font-size: 60px;
+    color: azure;
+    margin-bottom:30px ;
+}
+.movies{
+    display: flex;
+    justify-content:space-around ;
+    flex-wrap: wrap;
+}
+.movie{
+    width: 300px;
+    background-color: #1A1B2E;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.movie img {
+    display: block;         
+    width: 260px;           
+    height: 350px;          
+    object-fit: cover;      
+    margin: 0 auto 15px;    
+    border-radius: 8px;     
+}
+.movie{
+    color: azure;
+    padding: 10px;
+
+}
+.movie p{
+    font-size: 20px;
+    justify-content: space-between;
+}
+.movie h3{
+    font-size: 25px;
+}
+.movie:hover{
+    width: 300px;
+    background-color: azure;
+    color: #1A1B2E;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 10px;
+    box-shadow: 5px 5px 5px #1A1B2E ;
+    text-align: center;
+    cursor: pointer;
+}
+button{
+    font-size: 25px;
+    color: #1A1B2E;
+    background-color: azure;
+    border: 5px #1A1B2E solid;
+    border-radius: 10px;
+
+}
+button:hover{
+    font-size: 25px;
+    color: azure;
+    background-color: #1A1B2E;
+    border:  5px #1A1B2E solid;
+    border-radius: 10px;
+}

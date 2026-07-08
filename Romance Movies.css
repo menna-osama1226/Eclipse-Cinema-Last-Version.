@@ -1,0 +1,87 @@
+body {
+    background-image: url(https://images.pexels.com/photos/2310648/pexels-photo-2310648.jpeg?cs=tinysrgb&dpr=1&w=500);
+    background-repeat: no-repeat;
+    background-size: cover;        
+    background-position: center;   
+    background-attachment: fixed;  
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ff8fab;
+}
+.Romance{
+    width: 85%;
+    padding: 25px;
+    text-align: center; 
+}
+.Romance h2{
+    font-size: 60px;
+    color: azure;
+    margin-bottom:30px ;
+}
+.rmovies{
+    display: flex;
+    justify-content:space-around ;
+    flex-wrap: wrap;
+}
+.rmovie{
+    width: 300px;
+    background-color: #ff8fab;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.rmovie img {
+    display: block;         
+    width: 260px;           
+    height: 350px;          
+    object-fit: cover;      
+    margin: 0 auto 15px;    
+    border-radius: 8px;     
+}
+.rmovie{
+    color: azure;
+    padding: 10px;
+
+}
+.rmovie p{
+    font-size: 20px;
+    justify-content: space-between;
+}
+.rmovie h3{
+    font-size: 25px;
+}
+.rmovie:hover{
+    width: 300px;
+    background-color: azure;
+    color: #ff8fab;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 10px;
+    box-shadow: 5px 5px 5px #ff8fab ;
+    text-align: center;
+    cursor: pointer;
+}
+button{
+    font-size: 25px;
+    color: #ff8fab;
+    background-color: azure;
+    border: 5px #ff8fab solid;
+    border-radius: 10px;
+
+}
+button:hover{
+    font-size: 25px;
+    color: azure;
+    background-color: #ff8fab;
+    border:  5px #ff8fab solid;
+    border-radius: 10px;
+}

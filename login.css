@@ -1,0 +1,109 @@
+body{
+    background-color: #1A1B2E;
+}
+.login{
+    width :85%;
+    margin-left: auto;
+    margin-right: auto;
+   border-radius: 5px;
+  
+    color:#1A1B2E;
+    background-color: #7a4988;
+} 
+.login h2{
+    text-align: center;
+    font-size: 55px;
+    color: #7a4988;
+    background-color: #1A1B2E;
+    border: #7a4988 3px solid ;
+     border-radius: 5px;
+}
+ .elements{
+    text-align: center;
+ }
+
+.email{
+    width: 55%;
+}
+.Submit{ 
+     font-size: 25px;
+    color:#7a4988;
+    background-color:#1A1B2E;
+    border: #1A1B2E 4px solid;
+    border-radius: 7px;
+    padding: 6px;
+    margin-bottom: 20px;
+transition: 0.3s;
+}
+.Submit:hover{
+        font-size: 25px;
+    color: #1A1B2E;
+    background-color: #7a4988;
+    border: #1A1B2E 4px solid;
+    border-radius: 7px;
+margin-bottom: 30px;
+  padding: 5px;
+}
+.email{
+    
+    font-size: 25px;
+    margin-left: 25px;
+}
+input{
+    width: 50%;
+    margin-bottom: 50px;
+    background-color: #1a1b2ea3;
+    border: #1A1B2E 3px solid;
+    color: azure;
+    border-radius: 5px;
+    margin-top: 5px;
+    margin-bottom: 12px;
+    padding: 9px;
+}
+h4{
+    font-size: 35px;
+    margin-bottom: 5px;
+}
+.choice{
+    justify-content: space-between;
+}
+span{
+    height: 20px;
+    width: 20px;
+}
+
+.num{
+    width: 40%;
+    margin-left: 700px;
+    margin-top: 50px;
+}
+h2{
+    margin-bottom: 0px;
+}
+
+.form-container {
+    display: flex;
+    justify-content: space-around; 
+    padding: 20px;
+}
+
+
+.email-section, .num-section {
+    width: 45%;
+}
+
+
+input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+    background-color: #1a1b2ea3;
+    border: #1A1B2E 3px solid;
+    color: azure;
+    padding: 9px;
+}
+.form-container{
+    padding: 50px;
+}
+   
+ 

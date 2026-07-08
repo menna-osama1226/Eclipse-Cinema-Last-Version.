@@ -1,0 +1,87 @@
+body {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPFRFdOKad_P0ekYfBIdSCBx98nCs0gFD5DkzP42Xucc0npR4QdW5lwvWD&s=10);
+    background-repeat: no-repeat;
+    background-size: cover;        
+    background-position: center;   
+    background-attachment: fixed;  
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #d6ae7c;
+}
+.comedy{
+    width: 85%;
+    padding: 25px;
+    text-align: center; 
+}
+.comedy h2{
+    font-size: 60px;
+    color: #d6ae7c;
+    margin-bottom:30px ;
+}
+.cmovies{
+    display: flex;
+    justify-content:space-around ;
+    flex-wrap: wrap;
+}
+.cmovie{
+    width: 300px;
+    background-color: #d6ae7c;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.cmovie img {
+    display: block;         
+    width: 260px;           
+    height: 350px;          
+    object-fit: cover;      
+    margin: 0 auto 15px;    
+    border-radius: 8px;     
+}
+.cmovie{
+    color: azure;
+    padding: 10px;
+
+}
+.cmovie p{
+    font-size: 20px;
+    justify-content: space-between;
+}
+.cmovie h3{
+    font-size: 25px;
+}
+.cmovie:hover{
+    width: 300px;
+    background-color: azure;
+    color: #d6ae7c;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 10px;
+    box-shadow: 5px 5px 5px #d6ae7c ;
+    text-align: center;
+    cursor: pointer;
+}
+button{
+    font-size: 25px;
+    color: #d6ae7c;
+    background-color: azure;
+    border: 5px #d6ae7c solid;
+    border-radius: 10px;
+
+}
+button:hover{
+    font-size: 25px;
+    color: azure;
+    background-color: #d6ae7c;
+    border:  5px #d6ae7c solid;
+    border-radius: 10px;
+}
